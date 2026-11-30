@@ -1,4 +1,4 @@
-@font-face{font-family:Cairo;src:url(cairo.ttf);font-weight:200 1000}
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap');
 :root{--teal:#12AC9A;--deep:#054A4A;--ink:#0B252A;--org:#FF9F43;--mint:#E6F7F4;--gray:#5B6B6F;--line:#d9e6e5}
 *{box-sizing:border-box}body{margin:0;font-family:Cairo,sans-serif;color:var(--ink);background:#fff}
 a{color:inherit;text-decoration:none}
