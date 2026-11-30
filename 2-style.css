@@ -1,0 +1,38 @@
+@font-face{font-family:Cairo;src:url(cairo.ttf);font-weight:200 1000}
+:root{--teal:#12AC9A;--deep:#054A4A;--ink:#0B252A;--org:#FF9F43;--mint:#E6F7F4;--gray:#5B6B6F;--line:#d9e6e5}
+*{box-sizing:border-box}body{margin:0;font-family:Cairo,sans-serif;color:var(--ink);background:#fff}
+a{color:inherit;text-decoration:none}
+.btn{display:inline-block;border:0;border-radius:12px;padding:12px 22px;font:600 16px Cairo;cursor:pointer;background:var(--teal);color:#fff}
+.btn.alt{background:#fff;color:var(--deep);border:1.5px solid var(--line)}.btn.sm{padding:8px 14px;font-size:14px}
+nav.top{display:flex;align-items:center;gap:20px;padding:14px 5vw;border-bottom:1px solid var(--line);background:#fff;position:sticky;top:0;z-index:5}
+nav.top .brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:22px;color:var(--deep)}nav.top img{height:38px}
+nav.top .sp{flex:1}
+.hero{background:var(--mint);padding:64px 5vw;display:grid;grid-template-columns:1.2fr 1fr;gap:40px;align-items:center}
+.hero h1{font-size:44px;line-height:1.3;margin:0 0 16px;color:var(--deep)}.hero p{font-size:19px;color:var(--gray);margin:0 0 24px}
+.mock{background:#fff;border-radius:20px;padding:22px;box-shadow:0 10px 40px #054a4a22}
+.mock .vid{aspect-ratio:16/9;border-radius:12px;background:linear-gradient(135deg,var(--teal),var(--deep));display:grid;place-items:center;color:#fff;font-size:56px}
+section.s{padding:56px 5vw}section.s h2{font-size:30px;color:var(--deep);margin:0 0 24px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px}
+.card{border:1.5px solid var(--line);border-radius:16px;padding:20px;background:#fff}
+.card h3{margin:8px 0;color:var(--deep)}.card p{color:var(--gray);margin:0}.card .ic{font-size:30px}
+.price{font-size:32px;font-weight:800;color:var(--teal)}
+.note{background:#fff7ec;border:1px solid #ffd9a8;border-radius:10px;padding:8px 12px;font-size:13px;color:#8a5a14;margin-bottom:14px}
+footer{padding:28px 5vw;border-top:1px solid var(--line);color:var(--gray);font-size:14px}
+.auth{max-width:420px;margin:48px auto;padding:0 18px}
+label{display:block;font-weight:600;margin:14px 0 6px}
+input,select,textarea{width:100%;padding:12px;border:1.5px solid var(--line);border-radius:10px;font:16px Cairo;background:#fff}
+.layout{display:grid;grid-template-columns:230px 1fr;min-height:calc(100vh - 67px)}
+aside{background:var(--mint);padding:20px 14px;display:flex;flex-direction:column;gap:6px}
+aside a{padding:10px 14px;border-radius:10px;font-weight:600;color:var(--deep)}aside a.on{background:var(--teal);color:#fff}
+main{padding:28px 4vw;background:#fbfefd}main h1{margin:0 0 6px;color:var(--deep);font-size:28px}.sub{color:var(--gray);margin:0 0 22px}
+table{width:100%;border-collapse:collapse;background:#fff;border:1.5px solid var(--line);border-radius:12px;overflow:hidden}
+th,td{text-align:right;padding:12px 14px;border-bottom:1px solid var(--line)}th{background:var(--mint);color:var(--deep)}
+.tag{padding:3px 10px;border-radius:99px;font-size:13px;font-weight:600}.tag.ok{background:#d7f5ec;color:#0a7a5e}.tag.run{background:#fff0d9;color:#9a5a00}.tag.q{background:#e9eef0;color:var(--gray)}
+.steps{list-style:none;padding:0;margin:20px 0}.steps li{display:flex;gap:12px;align-items:center;padding:12px;border:1.5px solid var(--line);border-radius:12px;margin-bottom:8px;background:#fff}
+.steps .d{width:26px;height:26px;border-radius:50%;background:var(--line);display:grid;place-items:center;color:#fff;font-size:14px}
+.steps li.done .d{background:var(--teal)}.steps li.now .d{background:var(--org)}.steps li.now{border-color:var(--org)}
+.bar{height:10px;background:var(--line);border-radius:9px;overflow:hidden}.bar i{display:block;height:100%;background:var(--teal);transition:width .4s}
+.drop{border:2px dashed var(--teal);border-radius:16px;padding:34px;text-align:center;background:var(--mint);color:var(--deep);font-weight:600}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.script{white-space:pre-wrap;line-height:1.9}
+@media(max-width:760px){.hero{grid-template-columns:1fr}.hero h1{font-size:32px}.layout{grid-template-columns:1fr}aside{flex-direction:row;overflow:auto}.two{grid-template-columns:1fr}}
